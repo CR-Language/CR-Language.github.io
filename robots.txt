@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cr-lang.org/sitemap-index.xml
+Sitemap: https://CR-Language.github.io/sitemap-index.xml
